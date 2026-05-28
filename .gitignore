@@ -1,4 +1,13 @@
-t-ecom/t-ecom/node_modules/
-t-ecom/t-ecom/dist/
-t-ecom/t-ecom/.env
+ecomAI/node_modules/
+ecomAI/dist/
+ecomAI/.env
+
+ecom-project/target/
+ecom-project/.idea/
+
 ecom-project/src/main/resources/application.properties
+
+__MACOSX/
+._*
+
+*.log

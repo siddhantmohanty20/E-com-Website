@@ -67,6 +67,7 @@ public class ProductController {
             byte[] aiImage = productService.generateImage(name, category, description);
             return new ResponseEntity<>(aiImage, HttpStatus.OK);
         } catch (Exception e) {
+            e.printStackTrace();
             return new ResponseEntity<>(HttpStatus.INTERNAL_SERVER_ERROR);
         }
     }
@@ -78,6 +79,7 @@ public class ProductController {
             updatedProduct = productService.addOrUpateProduct(product,imageFile);
             return new ResponseEntity<>("Updated", HttpStatus.OK);
         } catch (Exception e) {
+            e.printStackTrace();
             return new ResponseEntity<>(e.getMessage(),HttpStatus.BAD_REQUEST);
         }
     }

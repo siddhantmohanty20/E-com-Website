@@ -8,7 +8,8 @@ const AppContext = createContext({
   addToCart: (product) => {},
   removeFromCart: (productId) => {},
   refreshData:() =>{},
-  updateStockQuantity: (productId, newQuantity) =>{}  
+  updateStockQuantity: (productId, newQuantity) =>{}
+  
 });
 
 export const AppProvider = ({ children }) => {
